@@ -112,8 +112,8 @@ keyElements.forEach(usingKeyboard);
 
 // update theme :
 
-const theme1 = document.querySelector("#theme1");
-const theme2 = document.querySelector("#theme2");
+const theme1 = document.querySelector(".theme1");
+const theme2 = document.querySelector(".theme2");
 const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
 
 const updateTheme = () => {
