@@ -228,13 +228,13 @@ input[type="radio"] {
   --buttons-hover: hsl(268, 47%, 50%);
   --enter-hover: hsl(177, 92%, 70%);
 }
-#theme1:checked {
+.theme1:checked {
   border: 0.8rem solid var(--enter-key-toggle-bg);
 }
-#theme2:checked {
+.theme2:checked {
   border: 0.8rem solid var(--enter-key-toggle-bg);
 }
-#theme3:checked {
+.theme3:checked {
   border: 0.8rem solid var(--enter-key-toggle-bg);
 }
 
