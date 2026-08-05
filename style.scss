@@ -183,7 +183,7 @@ input[type="radio"] {
   color: var(--footer-link-color);
 }
 
-:root:has(#theme2:checked) {
+:root:has(.theme2:checked) {
   --main-bg: hsl(0, 0%, 90%);
   --toggle-bg: hsl(0, 5%, 81%);
   --screen-bg: hsl(0, 0%, 93%);
@@ -206,7 +206,7 @@ input[type="radio"] {
   --buttons-hover: hsl(0, 0%, 100%);
   --enter-hover: hsl(25, 98%, 60%);
 }
-:root:has(#theme3:checked) {
+:root:has(.theme3:checked) {
   --main-bg: hsl(268, 75%, 9%);
   --toggle-bg: hsl(268, 71%, 12%);
   --screen-bg: hsl(268, 71%, 12%);
@@ -242,9 +242,7 @@ input[type="radio"] {
   .container {
     margin: 9.5rem auto;
   }
-  /* .calc-title {
-    font-size: 2rem;
-  } */
+
   .themes {
     min-width: 7rem;
   }
@@ -274,5 +272,10 @@ input[type="radio"] {
     &[data-value="Enter"] {
       font-size: 3rem;
     }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none;
   }
 }
