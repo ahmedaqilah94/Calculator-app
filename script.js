@@ -102,9 +102,8 @@ const usingKeyboard = (btn) => {
       btn.click();
       btn.classList.add("active-effect");
       return btn;
-      console.log(btn);
     }
-    window.addEventListener("keyup", (event) => {
+    window.addEventListener("keyup", () => {
       btn.classList.remove("active-effect");
     });
   });
