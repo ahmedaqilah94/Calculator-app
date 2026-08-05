@@ -1,0 +1,278 @@
+:root {
+  --main-bg: hsl(222, 26%, 31%);
+  --toggle-bg: hsl(223, 31%, 20%);
+  --screen-bg: hsl(224, 36%, 15%);
+
+  --key-bg: hsl(225, 21%, 49%);
+  --key-shadow: hsl(224, 28%, 35%);
+
+  --enter-key-toggle-bg: hsl(6, 63%, 50%);
+  --enter-key-shadow: hsl(6, 70%, 34%);
+
+  --key-gray-bg: hsl(0, 0%, 90%);
+  --key-gray-shadow: hsl(28, 16%, 65%);
+
+  --text-color: hsl(0, 100%, 100%);
+  --buttons-text-color: hsl(221, 14%, 31%);
+  --delete-text-color: hsl(0, 0%, 100%);
+  --enter-text-color: hsl(0, 0%, 100%);
+
+  --delete-hover: hsl(225, 21%, 70%);
+  --buttons-hover: hsl(0, 0%, 100%);
+  --enter-hover: hsl(6, 63%, 70%);
+
+  --footer-link-color: hsl(228, 45%, 44%);
+
+  --border-radius: 1rem;
+  --timing-animation: 0.3s;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "League Spartan", sans-serif;
+  font-weight: 700;
+  background-color: var(--main-bg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  position: relative;
+  color: var(--text-color);
+  transition: var(--timing-animation) ease-in-out;
+}
+.container {
+  margin: 3rem auto;
+  transition: var(--timing-animation) ease-in-out;
+}
+.header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.calc-title {
+  font-size: 3rem;
+  margin-inline-start: 0.7rem;
+}
+.themes-side {
+  display: flex;
+  align-items: center;
+  gap: 2.7rem;
+}
+.themes {
+  min-width: 7.1rem;
+}
+.theme-title {
+  font-size: 1.2rem;
+  letter-spacing: 0.1rem;
+  align-self: end;
+}
+.themes-labels {
+  display: flex;
+  gap: 1.7rem;
+  justify-content: center;
+  margin-bottom: 0.6rem;
+}
+.themes-radios {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--toggle-bg);
+  border-radius: var(--border-radius);
+  padding: 0.4rem;
+}
+
+input[type="radio"] {
+  appearance: none;
+  border: 0.8rem solid var(--toggle-bg);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: var(--timing-animation) ease-in-out;
+}
+
+.result-section {
+  height: 8.8rem;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 2.5rem;
+  font-size: 3.2rem;
+  background-color: var(--screen-bg);
+  margin-bottom: 2.4rem;
+  margin-top: 3.1rem;
+  border-radius: var(--border-radius);
+}
+.buttons-section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.3rem;
+  padding: 2.4rem;
+  background-color: var(--toggle-bg);
+  border-radius: var(--border-radius);
+  transition: var(--timing-animation) ease-in-out;
+}
+.calc__key {
+  min-width: 6rem;
+  min-height: 6rem;
+  padding-top: 0.5rem;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  border: none;
+  border-radius: 0.5rem;
+  font-family: inherit;
+  font-weight: inherit;
+  font-size: 2.4rem;
+  color: var(--buttons-text-color);
+  background-color: var(--key-gray-bg);
+  box-shadow: 0 0.4rem var(--key-gray-shadow);
+  transition: var(--timing-animation) ease-in-out;
+  &.calc__key.active-effect {
+    border-style: inset;
+  }
+
+  &:hover {
+    background-color: var(--buttons-hover);
+  }
+  &:active {
+    background-color: var(--key-gray-shadow);
+  }
+
+  &[data-value="Backspace"],
+  &[data-value="c"] {
+    background-color: var(--key-bg);
+    box-shadow: 0 0.4rem var(--key-shadow);
+    color: var(--delete-text-color);
+    font-size: 1.8rem;
+
+    &:hover {
+      background-color: var(--delete-hover);
+    }
+  }
+  &[data-value="Enter"] {
+    background-color: var(--enter-key-toggle-bg);
+    box-shadow: 0 0.4rem var(--enter-key-shadow);
+    color: var(--enter-text-color);
+    font-size: 1.8rem;
+
+    &:hover {
+      background-color: var(--enter-hover);
+    }
+  }
+}
+
+.calc__key--wide {
+  grid-column: span 2;
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+  position: absolute;
+  bottom: 1rem;
+}
+.attribution a {
+  color: var(--footer-link-color);
+}
+
+:root:has(#theme2:checked) {
+  --main-bg: hsl(0, 0%, 90%);
+  --toggle-bg: hsl(0, 5%, 81%);
+  --screen-bg: hsl(0, 0%, 93%);
+
+  --key-bg: hsl(185, 42%, 37%);
+  --key-shadow: hsl(185, 58%, 25%);
+
+  --enter-key-toggle-bg: hsl(25, 98%, 40%);
+  --enter-key-shadow: hsl(25, 99%, 27%);
+
+  --key-gray-bg: hsl(0, 0%, 90%);
+  --key-gray-shadow: hsl(35, 11%, 61%);
+
+  --text-color: hsl(60, 10%, 19%);
+  --buttons-text-color: hsl(60, 10%, 19%);
+  --delete-text-color: hsl(0, 0%, 100%);
+  --enter-text-color: hsl(0, 0%, 100%);
+
+  --delete-hover: hsl(185, 42%, 60%);
+  --buttons-hover: hsl(0, 0%, 100%);
+  --enter-hover: hsl(25, 98%, 60%);
+}
+:root:has(#theme3:checked) {
+  --main-bg: hsl(268, 75%, 9%);
+  --toggle-bg: hsl(268, 71%, 12%);
+  --screen-bg: hsl(268, 71%, 12%);
+
+  --key-bg: hsl(281, 89%, 26%);
+  --key-shadow: hsl(285, 91%, 52%);
+
+  --enter-key-toggle-bg: hsl(176, 100%, 44%);
+  --enter-key-shadow: hsl(177, 92%, 70%);
+  --key-gray-bg: hsl(268, 47%, 21%);
+  --key-gray-shadow: hsl(290, 70%, 36%);
+
+  --text-color: hsl(52, 100%, 62%);
+  --buttons-text-color: hsl(52, 100%, 62%);
+  --delete-text-color: hsl(0, 0%, 100%);
+  --enter-text-color: hsl(198, 20%, 13%);
+
+  --delete-hover: hsl(285, 91%, 50%);
+  --buttons-hover: hsl(268, 47%, 50%);
+  --enter-hover: hsl(177, 92%, 70%);
+}
+#theme1:checked {
+  border: 0.8rem solid var(--enter-key-toggle-bg);
+}
+#theme2:checked {
+  border: 0.8rem solid var(--enter-key-toggle-bg);
+}
+#theme3:checked {
+  border: 0.8rem solid var(--enter-key-toggle-bg);
+}
+
+@media (min-width: 75rem) {
+  .container {
+    margin: 9.5rem auto;
+  }
+  /* .calc-title {
+    font-size: 2rem;
+  } */
+  .themes {
+    min-width: 7rem;
+  }
+
+  .result-section {
+    height: 12.8rem;
+    padding: 0 3.5rem;
+    font-size: 6rem;
+  }
+
+  .buttons-section {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2.8rem;
+    padding: 3.2rem;
+    padding-bottom: 3.4rem;
+  }
+  .calc__key {
+    min-width: 10rem;
+    min-height: 6rem;
+    border-radius: 1rem;
+    font-size: 4rem;
+    &[data-value="Backspace"],
+    &[data-value="c"] {
+      font-size: 2.7rem;
+    }
+    &[data-value="Enter"] {
+      font-size: 3rem;
+    }
+  }
+}

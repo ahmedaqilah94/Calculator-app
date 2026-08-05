@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700;1,800&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Frontend Mentor | Calculator app</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  </head>
+  <body>
+    <main class="container">
+      <header class="header-section">
+        <h1 class="calc-title">calc</h1>
+        <div class="themes-side">
+          <p class="theme-title">THEME</p>
+          <div class="themes">
+            <div class="themes-labels">
+              <label for="theme1" class="theme-num">1</label>
+              <label for="theme2" class="theme-num">2</label>
+              <label for="theme3" class="theme-num">3</label>
+            </div>
+            <div class="themes-radios">
+              <input type="radio" id="theme1" name="theme" checked />
+              <input type="radio" id="theme2" name="theme" />
+              <input type="radio" id="theme3" name="theme" />
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="result-section">0</div>
+
+      <section class="buttons-section">
+        <button class="calc__key" data-type="number" data-value="7">
+          <span>7</span>
+        </button>
+        <button class="calc__key" data-type="number" data-value="8">
+          <span>8</span>
+        </button>
+        <button class="calc__key" data-type="number" data-value="9">
+          <span>9</span>
+        </button>
+        <button class="calc__key" data-type="operation" data-value="Backspace">
+          <span>DEL</span>
+        </button>
+        <button class="calc__key" data-type="number" data-value="4">
+          <span>4</span>
+        </button>
+        <button class="calc__key" data-type="number" data-value="5">
+          <span>5</span>
+        </button>
+        <button class="calc__key" data-type="number" data-value="6">
+          <span>6</span>
+        </button>
+        <button class="calc__key" data-type="operation" data-value="+">
+          <span>+</span>
+        </button>
+        <button class="calc__key" data-type="number" data-value="1">
+          <span>1</span>
+        </button>
+        <button class="calc__key" data-type="number" data-value="2">
+          <span>2</span>
+        </button>
+        <button class="calc__key" data-type="number" data-value="3">
+          <span>3</span>
+        </button>
+        <button class="calc__key" data-type="operation" data-value="-">
+          <span>-</span>
+        </button>
+        <button class="calc__key" data-type="number" data-value=".">
+          <span>.</span>
+        </button>
+        <button class="calc__key" data-type="number" data-value="0">
+          <span>0</span>
+        </button>
+        <button class="calc__key" data-type="operation" data-value="/">
+          <span>/</span>
+        </button>
+        <button class="calc__key" data-type="operation" data-value="*">
+          <span>x</span>
+        </button>
+        <button
+          class="calc__key calc__key--wide"
+          data-type="operation"
+          data-value="c"
+        >
+          <span>RESET</span>
+        </button>
+        <button
+          class="calc__key calc__key--wide"
+          data-type="operation"
+          data-value="Enter"
+        >
+          <span>=</span>
+        </button>
+      </section>
+    </main>
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Ahmed Aqilah</a>.
+    </footer>
+  </body>
+  <script src="./script.js"></script>
+</html>
