@@ -1,68 +1,82 @@
-# Frontend Mentor - Calculator app solution
+# Frontend Mentor - Calculator App Solution
 
-This is a solution to the [Calculator app challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/calculator-app-9lteq5N29). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
+This is my solution to the [Calculator App challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/calculator-app-9lteq5N29).
 
-## Table of contents
+The project focuses on building a responsive calculator with interactive functionality and customizable color themes.
 
-- [The challenge](#the-challenge)
-- [Screenshot](#screenshot)
-- [Links](#links)
-  - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
-  - [Useful resources](#useful-resources)
+## Table of Contents
+
+- [Overview](#overview)
+  - [The Challenge](#the-challenge)
+  - [Screenshot](#screenshot)
+  - [Live Demo](#live-demo)
+- [My Process](#my-process)
+  - [Built With](#built-with)
+  - [What I Learned](#what-i-learned)
+  - [Useful Resources](#useful-resources)
 - [Author](#author)
 
-### The challenge
+## Overview
+
+### The Challenge
 
 Users should be able to:
 
-- See the size of the elements adjust based on their device's screen size
-- Perform mathmatical operations like addition, subtraction, multiplication, and division
-- Adjust the color theme based on their preference
-- **Bonus**: Have their initial theme preference checked using `prefers-color-scheme` and have any additional changes saved in the browser
+- View the calculator with an optimal layout across different screen sizes.
+- Perform basic mathematical operations:
+  - Addition
+  - Subtraction
+  - Multiplication
+  - Division
+- Switch between different color themes.
+- Have their initial theme preference detected using `prefers-color-scheme`.
+- Save their selected theme preference in the browser.
 
 ### Screenshot
 
-![](./Screenshot.png)
+![Calculator App Screenshot](./Screenshot.png)
 
-### Links
+### Live Demo
 
-- Solution URL: [solution](https://github.com/ahmedaqilah94/Calculator-app)
-- Live Site URL: [live site](https://ahmedaqilah94.github.io/Calculator-app/)
+- **Live Site:** [View Live Demo](https://ahmedaqilah94.github.io/Calculator-app/)
+- **GitHub Repository:** [View Source Code](https://github.com/ahmedaqilah94/Calculator-app)
+- **Frontend Mentor Solution:** [View Solution](https://www.frontendmentor.io/solutions)
 
-### Built with
+## My Process
 
-- Semantic HTML5 markup
-- CSS custom properties
+### Built With
+
+- Semantic HTML5
+- CSS3 Custom Properties
 - Flexbox
 - CSS Grid
-- Mobile-first workflow
-- JS library
-- Sass
+- JavaScript
+- Sass (SCSS)
+- Responsive Web Design
+- Mobile-first Workflow
 
-### What I learned
+### What I Learned
 
-```html
-<h1>Some HTML code I'm proud of</h1>
-```
+Through this project, I improved my understanding of:
 
-```css
-.proud-of-this-css {
-  color: papayawhip;
-}
-```
+- DOM manipulation and event handling using JavaScript.
+- Implementing calculator logic and handling mathematical operations.
+- Managing application state and user interactions.
+- Creating reusable and maintainable CSS styles using Sass.
+- Implementing multiple themes with CSS custom properties.
+- Using `localStorage` to persist user preferences.
+- Detecting system color preferences using `prefers-color-scheme`.
+- Building responsive layouts for different screen sizes.
 
-```js
-const proudOfThisFunc = () => {
-  console.log("🎉");
-};
-```
+This project helped me strengthen my JavaScript fundamentals and improve my ability to build interactive, responsive web applications.
 
-### Useful resources
+### Useful Resources
 
-- [Almadrasa](https://www.almdrasa.com/) - This is an amazing deploma which helped me finally understand HTML CSS JS.
+- [Almdrasa](https://www.almdrasa.com/) - An Arabic learning platform that helped me build a strong foundation in HTML, CSS, and JavaScript.
+- [MDN Web Docs](https://developer.mozilla.org/) - A useful reference for understanding web technologies and JavaScript APIs.
+- [Frontend Mentor](https://www.frontendmentor.io/) - A great platform for improving frontend development skills through practical projects.
 
 ## Author
 
-- Github - [Ahmed Aqilah](https://github.com/ahmedaqilah94)
-- Frontend Mentor - [@ahmedaqilah94](https://www.frontendmentor.io/profile/ahmedaqilah94)
+- **GitHub:** [Ahmed Aqilah](https://github.com/ahmedaqilah94)
+- **Frontend Mentor:** [@ahmedaqilah94](https://www.frontendmentor.io/profile/ahmedaqilah94)
